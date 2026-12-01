@@ -1,0 +1,53 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2026-11-30T11:57:01.485+05:30  INFO 9060 --- [           main] c.g.recruitment.RecruitmentApplication   : Starting RecruitmentApplication v1.0.0 using Java 17.0.21.1 with PID 9060 (/home/ullas/project_2/Recruitment-System/backend/target/recruitment-1.0.0.jar started by ullas in /home/ullas/project_2/Recruitment-System/backend)
+2026-11-30T11:57:01.487+05:30  INFO 9060 --- [           main] c.g.recruitment.RecruitmentApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-11-30T11:57:02.056+05:30  INFO 9060 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-30T11:57:02.082+05:30  INFO 9060 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 22 ms. Found 6 JPA repository interfaces.
+2026-11-30T11:57:02.890+05:30  INFO 9060 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-11-30T11:57:02.899+05:30  INFO 9060 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-30T11:57:02.900+05:30  INFO 9060 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-11-30T11:57:02.932+05:30  INFO 9060 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-11-30T11:57:02.933+05:30  INFO 9060 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1382 ms
+2026-11-30T11:57:03.313+05:30  INFO 9060 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-11-30T11:57:03.376+05:30  INFO 9060 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-11-30T11:57:03.409+05:30  INFO 9060 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-11-30T11:57:03.579+05:30  INFO 9060 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-30T11:57:03.597+05:30  INFO 9060 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-30T11:57:03.686+05:30  INFO 9060 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4654e373
+2026-11-30T11:57:03.687+05:30  INFO 9060 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-30T11:57:03.708+05:30  WARN 9060 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-11-30T11:57:03.708+05:30  WARN 9060 --- [           main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2026-11-30T11:57:04.190+05:30  INFO 9060 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-30T11:57:04.246+05:30  INFO 9060 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-30T11:57:05.275+05:30  INFO 9060 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 4 endpoint(s) beneath base path '/actuator'
+2026-11-30T11:57:05.319+05:30  INFO 9060 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@5beda06e, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@2474331d, org.springframework.security.web.context.SecurityContextHolderFilter@aec9672, org.springframework.security.web.header.HeaderWriterFilter@29471e3e, org.springframework.web.filter.CorsFilter@46977829, org.springframework.security.web.authentication.logout.LogoutFilter@678db8be, com.git.recruitment.security.JwtAuthFilter@76685ab0, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@6789b471, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@32eca9f4, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@24eb71f6, org.springframework.security.web.session.SessionManagementFilter@718198db, org.springframework.security.web.access.ExceptionTranslationFilter@361a618e, org.springframework.security.web.access.intercept.AuthorizationFilter@21a09c5a]
+2026-11-30T11:57:05.470+05:30  WARN 9060 --- [           main] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-11-30T11:57:05.621+05:30  WARN 9060 --- [           main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-11-30T11:57:05.624+05:30  INFO 9060 --- [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-30T11:57:05.625+05:30  INFO 9060 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-11-30T11:57:05.629+05:30  INFO 9060 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-11-30T11:57:05.641+05:30  INFO 9060 --- [           main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-11-30T11:57:05.651+05:30 ERROR 9060 --- [           main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
